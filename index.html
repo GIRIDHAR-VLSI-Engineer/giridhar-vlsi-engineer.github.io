@@ -4,17 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Giridhar S — VLSI &amp; Embedded Engineer</title>
-<meta name="description" content="Final-year Electronics Engineering student specializing in VLSI Design & Technology. Building real hardware — from VLSI layouts on Cadence to Arduino/ESP32 prototypes. Open to internship and full-time roles.">
+<meta name="description" content="Final-year Electronics Engineering student specializing in VLSI Design & Technology. OpenROAD physical design and Clock Tree Synthesis, KiCad PCBs, and STM32/ESP32 firmware. Open to internship and full-time roles.">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://giridhar-vlsi-engineer.github.io/">
 <meta property="og:title" content="Giridhar S — VLSI & Embedded Engineer">
-<meta property="og:description" content="Final-year Electronics Engineering student specializing in VLSI Design & Technology. Building real hardware — from VLSI layouts on Cadence to Arduino/ESP32 prototypes.">
+<meta property="og:description" content="Final-year Electronics Engineering student specializing in VLSI Design & Technology. OpenROAD physical design, KiCad PCBs, and STM32/ESP32 firmware.">
 <meta property="og:image" content="https://giridhar-vlsi-engineer.github.io/coart_photo.png">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Giridhar S — VLSI & Embedded Engineer">
-<meta name="twitter:description" content="Final-year Electronics Engineering student specializing in VLSI Design & Technology. Building real hardware — from VLSI layouts on Cadence to Arduino/ESP32 prototypes.">
+<meta name="twitter:description" content="Final-year Electronics Engineering student specializing in VLSI Design & Technology. OpenROAD physical design, KiCad PCBs, and STM32/ESP32 firmware.">
 <meta name="twitter:image" content="https://giridhar-vlsi-engineer.github.io/coart_photo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -130,6 +130,8 @@
   .drc-clean { color:#4ade80; border-color:#4ade80; }
   .drc-running { color:#ffd60a; border-color:#ffd60a; }
   .macro-desc { font-family:'Inter',sans-serif; font-size:12.5px; line-height:1.75; color:#b0b6c0; margin-bottom:12px; }
+  .macro-list { font-family:'Inter',sans-serif; font-size:12.5px; line-height:1.75; color:#b0b6c0; margin:0 0 12px; padding-left:18px; }
+  .macro-list li { margin-bottom:6px; }
   .macro-tags { font-size:10.5px; color:#4a9eff; margin-bottom:10px; line-height:1.7; }
   .macro-tags::before { content:"NETLIST: "; color:#6b7280; }
   .macro-link { font-size:11px; color:#e8eaed; border-bottom:1px solid #4a9eff; }
@@ -145,7 +147,6 @@
     .proj-gallery .g-side { display:grid; grid-template-columns:1fr 1fr; gap:3px; }
     .proj-gallery .g-side-box { height:140px; }
   }
-  .proj-gallery-empty { border:1px dashed #2a3140; color:#4b5563; font-size:10.5px; padding:16px; text-align:center; margin-bottom:14px; font-family:'Inter',sans-serif; }
   .proj-gallery.screenshots { background:#fff; }
   .proj-gallery.screenshots .g-main img,
   .proj-gallery.screenshots .g-side-box img { object-fit:contain; background:#fff; }
@@ -212,7 +213,7 @@
         <rect x="177" y="9" width="6" height="6" fill="#ffd60a"/><rect x="277" y="9" width="6" height="6" fill="#ffd60a"/>
         <rect x="337" y="17" width="6" height="6" fill="#ffd60a"/><rect x="417" y="17" width="6" height="6" fill="#ffd60a"/>
       </svg>
-      <div class="tagline">Final-year Electronics Engineering student in Chennai, specializing in VLSI Design &amp; Technology. I like building things that actually work — <b>physical VLSI layouts on Cadence</b> on one end, Arduino and ESP32 prototypes on the other.</div>
+      <div class="tagline">Final-year Electronics Engineering student in Chennai, specializing in VLSI Design &amp; Technology. I like taking a design <b>from silicon to circuit board</b> — physical design and Clock Tree Synthesis with OpenROAD on one end, KiCad PCBs and STM32/ESP32 firmware on the other.</div>
       <div class="pins">
         <div class="pin"><span class="pin-num">3</span><span class="pin-label">Projects</span></div>
         <div class="pin"><span class="pin-num">5+</span><span class="pin-label">Intern &amp; Training</span></div>
@@ -241,42 +242,42 @@
 
   <div class="sub-label">Core Stack</div>
   <div class="core-grid">
-  <div class="core-item"><div class="core-top"><span class="core-name">Cadence Virtuoso 6.1.7</span><span class="core-dots">●●●●○</span></div><div class="core-used">Used in → <b>Dummy Cell Watermarking</b></div></div>
-  <div class="core-item"><div class="core-top"><span class="core-name">KLayout 0.28</span><span class="core-dots">●●●●○</span></div><div class="core-used">Used in → <b>Dummy Cell Watermarking</b></div></div>
+  <div class="core-item"><div class="core-top"><span class="core-name">OpenROAD / ORFS</span><span class="core-dots">●●●●○</span></div><div class="core-used">Used in → <b>RL-CTS</b></div></div>
+  <div class="core-item"><div class="core-top"><span class="core-name">KLayout</span><span class="core-dots">●●●●○</span></div><div class="core-used">Used in → <b>Dummy Cell Watermarking</b></div></div>
   <div class="core-item"><div class="core-top"><span class="core-name">Verilog HDL</span><span class="core-dots">●●●○○</span></div><div class="core-used">Used in → <b>VLSI Design Flow — RTL to GDS Workshop</b></div></div>
-  <div class="core-item"><div class="core-top"><span class="core-name">Python</span><span class="core-dots">●●●●●</span></div><div class="core-used">Used in → <b>Dummy Cell Watermarking, Anti-Deepfake Audio Auth</b></div></div>
-  <div class="core-item"><div class="core-top"><span class="core-name">Arduino / ESP32</span><span class="core-dots">●●●●○</span></div><div class="core-used">Used in → <b>Smart Curve Alert System, Anti-Deepfake Audio Auth</b></div></div>
+  <div class="core-item"><div class="core-top"><span class="core-name">Python</span><span class="core-dots">●●●●●</span></div><div class="core-used">Used in → <b>RL-CTS, Dummy Cell Watermarking</b></div></div>
+  <div class="core-item"><div class="core-top"><span class="core-name">Embedded C — STM32 / ESP32</span><span class="core-dots">●●●●○</span></div><div class="core-used">Used in → <b>Asyncronix Exoskeleton, Smart Curve Alert System</b></div></div>
+  <div class="core-item"><div class="core-top"><span class="core-name">KiCad</span><span class="core-dots">●●●●○</span></div><div class="core-used">Used in → <b>Asyncronix — 16-channel ADC breakout board</b></div></div>
   </div>
 
   <div class="sub-label">Also Familiar With</div>
   <div class="layer-grid">
-  <div class="layer-row l-m1"><div class="layer-name">M1 — EDA TOOLS</div><div class="layer-body">KLayout 0.28, Cadence Virtuoso 6.1.7, Assura DRC, Xilinx Vivado, Proteus 8</div></div>
-  <div class="layer-row l-m2"><div class="layer-name">M2 — VLSI / PHYSICAL DESIGN</div><div class="layer-body">GDSII Layout, Physical Design, DRC, Dummy Cell Insertion, IP Protection, GPDK045 45nm PDK</div></div>
-  <div class="layer-row l-poly"><div class="layer-name">POLY — LANGUAGES</div><div class="layer-body">Python (Advanced), Verilog HDL, C++</div></div>
-  <div class="layer-row l-diff"><div class="layer-name">DIFF — EMBEDDED SYSTEMS</div><div class="layer-body">Arduino Uno R3, Arduino Nano, ESP32, HC-12 Wireless, Ultrasonic Sensors, LCD/Servo/Stepper, INMP441 I2S Mic</div></div>
-  <div class="layer-row l-nwell"><div class="layer-name">NWELL — LIBRARIES</div><div class="layer-body">gdspy, pya (KLayout API), Streamlit, scikit-learn, librosa, Flask, NumPy/Pandas</div></div>
-  <div class="layer-row l-contact"><div class="layer-name">CONTACT — SECURITY &amp; OS</div><div class="layer-body">SHA-256, Digital Watermarking, Cryptographic Hashing, Ubuntu 24.04 LTS, Red Hat Linux, VMware</div></div>
+  <div class="layer-row l-m1"><div class="layer-name">M1 — VLSI &amp; PHYSICAL DESIGN</div><div class="layer-body">OpenROAD, OpenROAD-flow-scripts (ORFS), Clock Tree Synthesis (CTS), Static Timing Analysis (STA), WNS, TNS, Clock Skew, GDSII Layout</div></div>
+  <div class="layer-row l-m2"><div class="layer-name">M2 — REINFORCEMENT LEARNING</div><div class="layer-body">PPO, Gymnasium, Custom Environments</div></div>
+  <div class="layer-row l-poly"><div class="layer-name">POLY — PROGRAMMING &amp; HDL</div><div class="layer-body">Verilog HDL, C, Python</div></div>
+  <div class="layer-row l-diff"><div class="layer-name">DIFF — EDA &amp; DESIGN TOOLS</div><div class="layer-body">KLayout, Xilinx Vivado, KiCad, STM32CubeIDE, STM32CubeProgrammer, Cadence Virtuoso, Assura DRC</div></div>
+  <div class="layer-row l-nwell"><div class="layer-name">NWELL — EMBEDDED &amp; HARDWARE</div><div class="layer-body">STM32, ESP32, Arduino, I2C, UART, Motor Control (Stepper, Servo, DC), PCB Design</div></div>
+  <div class="layer-row l-contact"><div class="layer-name">CONTACT — TOOLS &amp; PLATFORMS</div><div class="layer-body">Linux, Docker, WSL2</div></div>
   </div>
 </section>
 
 <section id="projects">
   <div class="eyebrow">// MACRO BLOCKS — 3 INSTANTIATED</div>
   <h2>What I've Built</h2>
+
   <div class="macro">
-    <div class="macro-top"><span class="macro-name">SMART_CURVE_ALERT_SYSTEM</span><span class="macro-status drc-clean">DRC: CLEAN</span></div>
-    <div style="font-size:9.5px;color:#4b5563;font-family:'Inter',sans-serif;margin-bottom:10px;">(Completed &amp; verified)</div>
-    <div class="proj-gallery">
-      <div class="g-main"><img src="https://giridhar-vlsi-engineer.github.io/WhatsApp%20Image%202026-05-01%20at%207.14.00%20PM.jpeg" alt="Working on SCAS prototype"></div>
-      <div class="g-side">
-        <div class="g-side-box"><img src="https://giridhar-vlsi-engineer.github.io/WhatsApp%20Image%202026-05-01%20at%207.14.02%20PM.jpeg" alt="Arduino IDE and hardware"></div>
-        <div class="g-side-box"><img src="https://giridhar-vlsi-engineer.github.io/WhatsApp%20Image%202026-05-01%20at%207.14.01%20PM.jpeg" alt="TN-IMPACT 2026 KIT-CBE"></div>
-      </div>
-    </div>
-    <div class="macro-desc">Designed and built a two-module embedded hardware system for real-time vehicle detection at blind road curves. A solar-powered roadside transmitter communicates wirelessly with an in-vehicle receiver, delivering alerts through LCD display and voice output. The working prototype was presented at TN-IMPACT 2026, a state-level hackathon organized by TANCAM under the Government of Tamil Nadu, as part of Team ASTRIX.</div>
-    <div class="macro-tags">Arduino Uno, HC-12 Wireless, Ultrasonic Sensors, LCD Display, Voice Module, Solar Power, C++</div>
+    <div class="macro-top"><span class="macro-name">RL-CTS: Reinforcement Learning for Skew-Aware Buffer Optimization in Clock Tree Synthesis</span><span class="macro-status drc-running">IN PROGRESS · JUL 2026 – PRESENT</span></div>
+    <div style="font-size:9.5px;color:#4b5563;font-family:'Inter',sans-serif;margin-bottom:10px;">(Phase 1 complete · PPO training next)</div>
+    <div class="macro-desc">A PPO-based reinforcement learning framework that optimizes clock buffers beyond the TritonCTS heuristics in OpenROAD.</div>
+    <ul class="macro-list">
+      <li>Set up a reproducible ASIC flow (ORFS, Nangate45) in Docker on WSL2, and ran timing-stressed baselines on ibex, AES, JPEG, and PicoRV32 — comparing WNS, TNS, skew, power, area, and buffer count.</li>
+      <li>Built a custom Gymnasium environment (CTSEnv) on the OpenROAD Python API with 3 buffer-size actions, [WNS, TNS] observations, and a TNS-improvement reward.</li>
+      <li>Fixed a silent zero-timing-read bug, added parasitic re-estimation after each buffer swap, and validated repeatable behavior on stressed ibex (1,458 violating endpoints, TNS −64.46 ns).</li>
+    </ul>
+    <div class="macro-tags">OpenROAD, ORFS, Nangate45, Gymnasium, PPO, Docker, WSL2, Python</div>
     <a href="https://github.com/GIRIDHAR-VLSI-Engineer" class="macro-link">VIEW REPOSITORY →</a>
-    <a href="https://giridhar-vlsi-engineer.github.io/Tancam-cert.pdf" class="macro-link" style="margin-left:14px;">VIEW HACKATHON CERTIFICATE ↗</a>
   </div>
+
   <div class="macro">
     <div class="macro-top"><span class="macro-name">Python-Based Layout-Level Dummy Cell Watermarking for IP Protection</span><span class="macro-status drc-clean">DRC: CLEAN</span></div>
     <div style="font-size:9.5px;color:#4b5563;font-family:'Inter',sans-serif;margin-bottom:10px;">(Completed &amp; verified)</div>
@@ -287,17 +288,25 @@
         <div class="g-side-box"><img src="https://giridhar-vlsi-engineer.github.io/dummy-cell-simulation-output-2.png" alt="PHASE II – Simulation Output 2"></div>
       </div>
     </div>
-    <div class="macro-desc">Led the technical implementation of a 3-member team project — designed the watermarking algorithm, built the Streamlit application, and handled DRC verification on Cadence Virtuoso. The tool embeds verifiable ownership identity directly into GDSII layouts using BASE64 encoding and SHA-256 hashing, achieving zero DRC violations on the GPDK045 45nm process.</div>
+    <div class="macro-desc">Led the technical implementation of a 3-member team project — designed the watermarking algorithm, built the Streamlit application, and handled DRC verification on Cadence Virtuoso. The tool embeds verifiable ownership identity directly into GDSII layouts using BASE64 encoding and SHA-256 hashing, scattering it as dummy cells. Detection was verified on CMOS inverter layouts (GPDK045 45nm) with zero DRC violations and zero power impact.</div>
     <div class="macro-tags">Python, KLayout pya API, Cadence Virtuoso, Assura DRC, Streamlit, SHA-256</div>
     <a href="https://github.com/GIRIDHAR-VLSI-Engineer" class="macro-link">VIEW REPOSITORY →</a>
   </div>
+
   <div class="macro">
-    <div class="macro-top"><span class="macro-name">ANTI_DEEPFAKE_AUDIO_AUTH</span><span class="macro-status drc-running">DRC: RUNNING</span></div>
-    <div style="font-size:9.5px;color:#4b5563;font-family:'Inter',sans-serif;margin-bottom:10px;">(In progress)</div>
-    <div class="proj-gallery-empty">+ Add project images here</div>
-    <div class="macro-desc">ESP32 + I2S mic embeds inaudible ultrasonic watermarks at recording. Flask backend with cryptographic signing + scikit-learn/librosa ML for AI voice detection. React frontend for real-time verification.</div>
-    <div class="macro-tags">ESP32, INMP441 I2S Mic, Flask, scikit-learn, librosa, React</div>
-    <span class="macro-link" style="color:#6b7280; border-color:#3a4150;">COMING SOON</span>
+    <div class="macro-top"><span class="macro-name">SMART_CURVE_ALERT_SYSTEM</span><span class="macro-status drc-clean">DRC: CLEAN</span></div>
+    <div style="font-size:9.5px;color:#4b5563;font-family:'Inter',sans-serif;margin-bottom:10px;">(Completed &amp; verified)</div>
+    <div class="proj-gallery">
+      <div class="g-main"><img src="https://giridhar-vlsi-engineer.github.io/WhatsApp%20Image%202026-05-01%20at%207.14.00%20PM.jpeg" alt="Working on SCAS prototype"></div>
+      <div class="g-side">
+        <div class="g-side-box"><img src="https://giridhar-vlsi-engineer.github.io/WhatsApp%20Image%202026-05-01%20at%207.14.02%20PM.jpeg" alt="Arduino IDE and hardware"></div>
+        <div class="g-side-box"><img src="https://giridhar-vlsi-engineer.github.io/WhatsApp%20Image%202026-05-01%20at%207.14.01%20PM.jpeg" alt="TN-IMPACT 2026 KIT-CBE"></div>
+      </div>
+    </div>
+    <div class="macro-desc">Designed and built a two-module embedded hardware system for real-time vehicle detection at blind road curves. A solar-powered roadside transmitter pole with LED alerts communicates wirelessly with an in-vehicle receiver, delivering alerts through LCD display and voice output. The working prototype was presented at TN-IMPACT 2026, a state-level hackathon organized by TANCAM under the Government of Tamil Nadu, as part of Team ASTRIX.</div>
+    <div class="macro-tags">Arduino Uno, HC-12 Wireless, Ultrasonic Sensors, LCD Display, Voice Module, Solar Power, C++</div>
+    <a href="https://github.com/GIRIDHAR-VLSI-Engineer" class="macro-link">VIEW REPOSITORY →</a>
+    <a href="https://giridhar-vlsi-engineer.github.io/Tancam-cert.pdf" class="macro-link" style="margin-left:14px;">VIEW HACKATHON CERTIFICATE ↗</a>
   </div>
 </section>
 
@@ -312,14 +321,15 @@
 
   <div class="exp-heading">Experience &amp; Training</div>
   <div class="path-row"><div class="path-node" style="background:#4a9eff;"></div><div class="path-body">
-    <div class="path-top"><span class="path-title">Embedded Systems Engineering Intern — Asyncronix Private Limited</span><span class="path-period">Jun 2026 – Present</span></div>
-    <div class="path-sub">AI-Based Exoskeleton · Incubated at iTNT Hub, Anna University, Chennai</div>
-    <ul class="path-bullets"><li>Own the embedded systems side of Asyncronix's AI-based exoskeleton — handling sensor integration, firmware, and control logic that bring the product's AI capabilities to life on real hardware</li><li>Work hands-on with microcontrollers and sensor systems, translating software-level intelligence into real-time physical response</li><li>Gaining end-to-end exposure to building a wearable robotics product from the incubation stage up, inside one of Tamil Nadu's recognized deep-tech startup ecosystems</li></ul>
+    <div class="path-top"><span class="path-title">Electronics Intern (PCB &amp; Embedded R&amp;D) — Asyncronix Private Limited</span><span class="path-period">Jun 2026 – Aug 2026</span></div>
+    <div class="path-sub">Lower Body Exoskeleton Project · iTNT Hub, Anna University, Chennai</div>
+    <ul class="path-bullets"><li>Designed a 2-layer, 16-channel ADC breakout board with two MCP3208 ADCs in KiCad 9, covering schematic capture, PCB layout, and design rules</li><li>Wrote and tested Embedded C firmware on STM32 (NUCLEO-H7, Black Pill) and ESP32-S3 boards, working close to the hardware at register level</li><li>Implemented stepper, servo, and DC motor control, and worked on acceleration/deceleration ramping for steppers</li><li>Built an I2C driver for an SSD1306 OLED with a rotary-encoder motor menu; interfaced ADS1115 ADCs with potentiometers for a smart glove, debugging I2C</li></ul>
+    <a href="https://giridhar-vlsi-engineer.github.io/asyncronix-certificate.pdf" class="path-cert">VIEW CERTIFICATE ↗</a>
   </div></div>
   <div class="path-row"><div class="path-node" style="background:#ff4aeb;"></div><div class="path-body">
-    <div class="path-top"><span class="path-title">Intern — 4SG Technology</span><span class="path-period">Aug–Nov 2025 (4 mo)</span></div>
-    <div class="path-sub">Hardware Servicing · Authorized Canon &amp; Epson Service Partner</div>
-    <ul class="path-bullets"><li>Completed a 4-month internship in hardware diagnostics and technical support at 4SG Technologies, an authorized Canon &amp; Epson service partner in Chennai</li><li>Diagnosed and repaired 3–4 devices daily, including fuser units, gear assemblies, and toner mechanisms, in a live, fast-paced service environment</li><li>Recognized with a certificate and letter of recommendation for technical competence, discipline, and reliability</li></ul>
+    <div class="path-top"><span class="path-title">Hardware Service Intern — 4SG Technology</span><span class="path-period">Aug–Nov 2025 (4 mo)</span></div>
+    <div class="path-sub">Canon, Brother &amp; Epson Copiers · Chennai</div>
+    <ul class="path-bullets"><li>Repaired copiers — fuser units, roller drives, and paper-feed faults — in a live, fast-paced service environment</li><li>Recognized with a certificate and Letter of Recommendation for technical competence, discipline, and reliability</li></ul>
     <a href="https://giridhar-vlsi-engineer.github.io/4sg-certificate.pdf" class="path-cert">VIEW CERTIFICATE ↗</a>
   </div></div>
   <div class="path-row"><div class="path-node" style="background:#ff3d3d;"></div><div class="path-body">
@@ -329,9 +339,9 @@
     <a href="https://giridhar-vlsi-engineer.github.io/maestrominds-certificate.pdf" class="path-cert">VIEW CERTIFICATE ↗</a>
   </div></div>
   <div class="path-row"><div class="path-node" style="background:#4ade80;"></div><div class="path-body">
-    <div class="path-top"><span class="path-title">Trainee — CITD Extension Centre, Guindy, Chennai</span><span class="path-period">Nov 2025–Jan 2026 (6 wk)</span></div>
-    <div class="path-sub">Entrepreneurship-cum-Skill Development Programme (E-SDP) — Emerging IoT Applications · MSME-TC-CITD Hyderabad</div>
-    <ul class="path-bullets"><li>Received structured training in IoT and embedded systems architecture, covering Arduino Uno R3, Nano, and ESP32 platforms and their real-world applications</li><li>Directly applied this training to develop the hardware prototype for the Smart Curve Alert System</li></ul>
+    <div class="path-top"><span class="path-title">IoT &amp; Embedded Systems Trainee (ESDP) — MSME-DFO Guindy</span><span class="path-period">Nov 2025–Jan 2026 (6 wk)</span></div>
+    <div class="path-sub">Entrepreneurship-cum-Skill Development Programme (E-SDP) — Emerging IoT Applications · Govt. of India</div>
+    <ul class="path-bullets"><li>Trained on Arduino Uno R3, Nano, and ESP32 with LCD, servo, and stepper circuits</li><li>Applied this training directly to develop the hardware prototype for the Smart Curve Alert System</li></ul>
     <a href="https://giridhar-vlsi-engineer.github.io/msme-dfo-certificate.pdf" class="path-cert">VIEW CERTIFICATE ↗</a>
   </div></div>
   <div class="path-row"><div class="path-node" style="background:#c9a227;"></div><div class="path-body">
@@ -363,7 +373,7 @@
 <section id="contact">
   <div class="eyebrow">// READY FOR TAPE-OUT <span style="color:#4b5563;">(let's talk)</span></div>
   <h2>Let's Connect</h2>
-  <div class="contact-tagline">Open to full-time, part-time, or internship opportunities in VLSI/RTL Design or Embedded Systems, anywhere in India. Always ready to learn new things and continuously update my skills.</div>
+  <div class="contact-tagline">Open to full-time, part-time, or internship opportunities in VLSI, Physical Design, RTL Design, or Embedded Systems, anywhere in India. Always ready to learn new things and keep learning by building.</div>
   <div class="contact-links">
     <a href="mailto:giridharsridharan11@gmail.com">giridharsridharan11@gmail.com</a>
     <a href="https://www.linkedin.com/in/giridhar-s-6a0010373">LinkedIn</a>
